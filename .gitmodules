@@ -5,7 +5,7 @@
 [submodule "mod/booking"]
 	path = mod/booking
 	url = https://github.com/Wunderbyte-GmbH/moodle-mod_booking.git
-	branch = main
+	branch = MOODLE_405_STABLE
 [submodule "mod/checklist"]
 	path = mod/checklist
 	url = https://github.com/davosmith/moodle-checklist.git
@@ -89,7 +89,7 @@
 [submodule "blocks/massaction"]
 	path = blocks/massaction
 	url = https://github.com/Syxton/moodle-block_massaction.git
-	branch = MOODLE_405_DEV
+	branch = MOODLE_405_STABLE
 [submodule "blocks/messageteacher"]
 	path = blocks/messageteacher
 	url = https://github.com/marxjohnson/moodle-block_messageteacher.git
@@ -97,7 +97,7 @@
 [submodule "blocks/onlinesurvey"]
 	path = blocks/onlinesurvey
 	url = https://github.com/evasys-community/moodle-block_onlinesurvey.git
-	branch = master
+	branch = MOODLE_405_STABLE
 [submodule "blocks/people"]
 	path = blocks/people
 	url = https://github.com/moodle-an-hochschulen/moodle-block_people.git
@@ -106,10 +106,6 @@
 	path = blocks/quickmail
 	url = https://github.com/catalyst/lsuce-block_quickmail.git
 	branch = catalyst-master
-[submodule "blocks/ranking"]
-	path = blocks/ranking
-	url = https://github.com/willianmano/moodle-block_ranking.git
-	branch = master
 [submodule "blocks/xp"]
 	path = blocks/xp
 	url = https://github.com/FMCorz/moodle-block_xp.git
@@ -132,8 +128,8 @@
 	branch = master
 [submodule "report/overviewstats"]
 	path = report/overviewstats
-	url = https://github.com/dualcube/moodle-report_overviewstats.git
-	branch = master
+	url = https://github.com/Wunderbyte-GmbH/moodle-report_overviewstats.git
+	branch = MOODLE_405_STABLE
 [submodule "report/roster"]
 	path = report/roster
 	url = https://github.com/LafColITS/moodle-report_roster.git
@@ -213,7 +209,7 @@
 [submodule "plagiarism/turnitin"]
 	path = plagiarism/turnitin
 	url = https://github.com/turnitin/moodle-plagiarism_turnitin.git
-	branch = develop
+	branch = master
 [submodule "filter/estreamauth"]
 	path = filter/estreamauth
 	url = https://github.com/PlaneteStream/moodle-filter_estreamauth.git
@@ -241,11 +237,11 @@
 [submodule "mod/hvp"]
 	path = mod/hvp
 	url = https://github.com/Wunderbyte-GmbH/moodle-mod_hvp
-	branch = master
+	branch = main
 [submodule "local/wunderbyte_table"]
 	path = local/wunderbyte_table
 	url = https://github.com/Wunderbyte-GmbH/moodle-local_wunderbyte_table.git
-	branch = main
+	branch = MOODLE_405_STABLE
 [submodule "lib/editor/atto/plugins/bsgrid"]
 	path = lib/editor/atto/plugins/bsgrid
 	url = https://github.com/academic-moodle-cooperation/moodle-atto_bsgrid.git
@@ -276,8 +272,8 @@
 	branch = master
 [submodule "filter/embedquestion"]
 	path = filter/embedquestion
-	url = https://github.com/moodleou/moodle-filter_embedquestion.git
-	branch = main
+	url = https://github.com/Wunderbyte-GmbH/moodle-filter_embedquestion.git
+	branch = MOODLE_405_STABLE
 [submodule "mod/mindmap"]
 	path = mod/mindmap
 	url = https://github.com/t6nis/moodle-mod_mindmap.git
@@ -300,8 +296,8 @@
 	branch = main
 [submodule "report/embedquestion"]
 	path = report/embedquestion
-	url = https://github.com/moodleou/moodle-report_embedquestion.git
-	branch = main
+	url = https://github.com/Wunderbyte-GmbH/moodle-report_embedquestion.git
+	branch = MOODLE_405_STABLE
 [submodule "mod/quiz/accessrule/onesession"]
 	path = mod/quiz/accessrule/onesession
 	url = https://github.com/Wunderbyte-GmbH/moodle-quizaccess_onesession.git
@@ -320,8 +316,8 @@
 	branch = MOODLE_401_STABLE
 [submodule "mod/quiz/report/answersheets"]
 	path = mod/quiz/report/answersheets
-	url = https://github.com/moodleou/moodle-quiz_answersheets.git
-	branch = main
+	url = https://github.com/Wunderbyte-GmbH/moodle-quiz_answersheets.git
+	branch = MOODLE_405_STABLE
 [submodule "lib/editor/atto/plugins/wordimport"]
 	path = lib/editor/atto/plugins/wordimport
 	url = https://github.com/ecampbell/moodle-atto_wordimport.git
@@ -329,9 +325,11 @@
 [submodule "grade/grading/form/dukrub"]
 	path = grade/grading/form/dukrub
 	url = https://github.com/Wunderbyte-GmbH/moodle-gradingform_dukrub.git
+	branch = MOODLE_405_STABLE
 [submodule "mod/quiz/accessrule/proctoring"]
 	path = mod/quiz/accessrule/proctoring
 	url = https://github.com/Wunderbyte-GmbH/moodle-quizaccess_proctoring.git
+	branch = master
 [submodule "blocks/progress"]
 	path = blocks/progress
 	url = https://github.com/Wunderbyte-GmbH/moodle-block_progress.git
